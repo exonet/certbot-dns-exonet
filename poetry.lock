@@ -2,14 +2,14 @@
 
 [[package]]
 name = "acme"
-version = "5.10.0"
+version = "5.11.0"
 description = "ACME protocol implementation in Python"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "acme-5.10.0-py3-none-any.whl", hash = "sha256:406c2ee832ad7903cba9d300fb53c5f2a66b4fe0793ee0eb8b1a19760db3f71a"},
-    {file = "acme-5.10.0.tar.gz", hash = "sha256:12f7de98431d39028e02daafe512a82a1496964cbebcfe6d9a115147c9ad1861"},
+    {file = "acme-5.11.0-py3-none-any.whl", hash = "sha256:38f50f8fc31ab8648ec6f9c012a030703a21c56f878f391faa8670d4e6769720"},
+    {file = "acme-5.11.0.tar.gz", hash = "sha256:8921572593e197b769263a6fc665693eb0f3287c56ce480bb74b2f7130d05c44"},
 ]
 
 [package.dependencies]
@@ -121,18 +121,18 @@ files = [
 
 [[package]]
 name = "certbot"
-version = "5.10.0"
+version = "5.11.0"
 description = "ACME client"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "certbot-5.10.0-py3-none-any.whl", hash = "sha256:a49bb7773b343e32871964983adb95140b1ef771566c5f090f4b7e3f45900f65"},
-    {file = "certbot-5.10.0.tar.gz", hash = "sha256:522517720f39b5ddb5a2841bda87f27693a1f58e9fa90d6823c288822cc9a204"},
+    {file = "certbot-5.11.0-py3-none-any.whl", hash = "sha256:75740c60d13009386e36fa7696529b7374b9ee2a4d2ad54082bbb4b987765699"},
+    {file = "certbot-5.11.0.tar.gz", hash = "sha256:c18e66171a8a0c2c7d8b4a48d25657c0c6e3df7d5924a3ecf2216ebe61408bd2"},
 ]
 
 [package.dependencies]
-acme = ">=5.10.0"
+acme = ">=5.11.0"
 ConfigArgParse = ">=1.5.3"
 configobj = ">=5.0.6"
 cryptography = ">=47.0.0"
@@ -144,10 +144,10 @@ pywin32 = {version = ">=300", markers = "sys_platform == \"win32\""}
 
 [package.extras]
 all = ["certbot[apache,dev,docs,nginx,test]"]
-apache = ["certbot-apache (>=5.10.0)", "python-augeas"]
+apache = ["certbot-apache (>=5.11.0)", "python-augeas"]
 dev = ["apacheconfig (>=0.3.2)", "build", "ipdb", "poetry (>=1.2.0)", "poetry-plugin-export (>=1.9.0)", "towncrier", "twine"]
 docs = ["Sphinx (>=1.2)", "sphinx_rtd_theme"]
-nginx = ["PyOpenSSL (>=25.0.0)", "certbot-nginx (>=5.10.0)", "pyparsing (>=3.0.0)"]
+nginx = ["PyOpenSSL (>=25.0.0)", "certbot-nginx (>=5.11.0)", "pyparsing (>=3.0.0)"]
 test = ["coverage", "mypy", "pip", "pylint", "pytest", "pytest-cov (>=4.1.0)", "pytest-xdist", "ruff", "setuptools", "tox", "types-httplib2", "types-pyRFC3339", "types-pywin32", "types-requests", "types-setuptools", "uv", "wheel"]
 
 [[package]]
@@ -894,15 +894,15 @@ profile = ["gprof2dot (>=2022.7.29)"]
 
 [[package]]
 name = "distlib"
-version = "0.4.4"
+version = "0.4.5"
 description = "Distribution utilities"
 optional = false
 python-versions = "*"
 groups = ["dev"]
 markers = "python_version >= \"3.11\""
 files = [
-    {file = "distlib-0.4.4-py2.py3-none-any.whl", hash = "sha256:cf09d55b1e85a89576b036aeb71550bfd68320f3f21761ca329eadadad918638"},
-    {file = "distlib-0.4.4.tar.gz", hash = "sha256:ca4175b4ac7f71223cc30ed7248c45d2b38c2439d8ee6e498ab67ed63cf3508d"},
+    {file = "distlib-0.4.5-py2.py3-none-any.whl", hash = "sha256:5ecb9de421959c555a9c322614685c4584c5875030047663ae54042ffca80a61"},
+    {file = "distlib-0.4.5.tar.gz", hash = "sha256:0e40821787eb8831fad1a5a240bc1492f4b206dac47b2f6307576109a6539020"},
 ]
 
 [[package]]
@@ -967,15 +967,15 @@ files = [
 
 [[package]]
 name = "filelock"
-version = "4.3.3"
+version = "4.5.3"
 description = "A platform independent file lock."
 optional = false
 python-versions = ">=3.11"
 groups = ["main", "dev"]
 markers = "python_version >= \"3.11\""
 files = [
-    {file = "filelock-4.3.3-py3-none-any.whl", hash = "sha256:a03c1dac54ffe24bd0e8478b37aa19d8f89186a9ccc90e2acac88ad809deb3b3"},
-    {file = "filelock-4.3.3.tar.gz", hash = "sha256:91d2427a74e2a5e78a1c94fc348dc8803b5f3f64dc5d6e6bab10bad29278650f"},
+    {file = "filelock-4.5.3-py3-none-any.whl", hash = "sha256:06886998a31a109eba424856c325ba935bc3a3d4c78e902b64a0179780f33ea9"},
+    {file = "filelock-4.5.3.tar.gz", hash = "sha256:d61a1ef06e7eb38e07eff592fc365bbb57e1811fc3f916cd571518a1f2743f60"},
 ]
 
 [[package]]
@@ -996,14 +996,14 @@ license = ["ukkonen"]
 
 [[package]]
 name = "idna"
-version = "3.21"
+version = "3.22"
 description = "Internationalized Domain Names in Applications (IDNA)"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "idna-3.21-py3-none-any.whl", hash = "sha256:387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7"},
-    {file = "idna-3.21.tar.gz", hash = "sha256:13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"},
+    {file = "idna-3.22-py3-none-any.whl", hash = "sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"},
+    {file = "idna-3.22.tar.gz", hash = "sha256:136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"},
 ]
 
 [package.extras]
@@ -1415,15 +1415,15 @@ files = [
 
 [[package]]
 name = "platformdirs"
-version = "4.14.9"
+version = "4.14.10"
 description = "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`."
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 markers = "python_version >= \"3.11\""
 files = [
-    {file = "platformdirs-4.14.9-py3-none-any.whl", hash = "sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea"},
-    {file = "platformdirs-4.14.9.tar.gz", hash = "sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d"},
+    {file = "platformdirs-4.14.10-py3-none-any.whl", hash = "sha256:07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207"},
+    {file = "platformdirs-4.14.10.tar.gz", hash = "sha256:4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0"},
 ]
 
 [[package]]
@@ -1637,15 +1637,15 @@ testing = ["process-tests", "pytest-xdist", "virtualenv"]
 
 [[package]]
 name = "python-discovery"
-version = "1.9.10"
+version = "1.9.12"
 description = "Python interpreter discovery"
 optional = false
 python-versions = ">=3.9"
 groups = ["dev"]
 markers = "python_version >= \"3.11\""
 files = [
-    {file = "python_discovery-1.9.10-py3-none-any.whl", hash = "sha256:c58a4bdba347a890db32a2d715025aa7445436dddd117614f1199de00a3d04b9"},
-    {file = "python_discovery-1.9.10.tar.gz", hash = "sha256:048422aae4cada8777488c9925f653e6831130016fa0809d6e07fa2c87df5dd1"},
+    {file = "python_discovery-1.9.12-py3-none-any.whl", hash = "sha256:097f976582fd19a46aa223d91a36f8b1778f5739724623d7df18bd4165cecd2b"},
+    {file = "python_discovery-1.9.12.tar.gz", hash = "sha256:93619c779007782b254b76b3c1015707534eea8fc06e0a4a2ca9140c80671b4e"},
 ]
 
 [package.dependencies]
@@ -2005,15 +2005,15 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 
 [[package]]
 name = "virtualenv"
-version = "21.16.0"
+version = "21.17.5"
 description = "Virtual Python Environment builder"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 markers = "python_version >= \"3.11\""
 files = [
-    {file = "virtualenv-21.16.0-py3-none-any.whl", hash = "sha256:99bff8fa0105f9a18ce53d2e5e64c9c5a9014c085df3789634f794e347677623"},
-    {file = "virtualenv-21.16.0.tar.gz", hash = "sha256:7a8d8b57159e6db1079a22a0e18fde320ff542a007dabe14737eb9e3d3d232fc"},
+    {file = "virtualenv-21.17.5-py3-none-any.whl", hash = "sha256:29b636fa839139eaf473a5cbb6ef4459af1ed8bb9b4b0be5dcc337f42a3073a6"},
+    {file = "virtualenv-21.17.5.tar.gz", hash = "sha256:b72bad7321b6ef64c933d54c6249b6f1b33b5e69739a70426046f01dcc102622"},
 ]
 
 [package.dependencies]
