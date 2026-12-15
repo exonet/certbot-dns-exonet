@@ -713,7 +713,10 @@ files = [
 ]
 
 [package.dependencies]
-cffi = {version = ">=2.0.0", markers = "platform_python_implementation != \"PyPy\""}
+cffi = [
+    {version = ">=2.0.0", markers = "platform_python_implementation != \"PyPy\""},
+    {version = ">=2.1.1", markers = "python_full_version >= \"3.15.0\" and platform_python_implementation != \"PyPy\""},
+]
 
 [package.extras]
 ssh = ["bcrypt (>=3.1.5)"]
@@ -1127,7 +1130,10 @@ ast-serialize = ">=0.12.1,<1.0.0"
 librt = {version = ">=0.16.0", markers = "platform_python_implementation != \"PyPy\""}
 mypy_extensions = ">=1.0.0"
 pathspec = ">=1.0.0"
-typing_extensions = {version = ">=4.6.0", markers = "python_version < \"3.15\""}
+typing_extensions = [
+    {version = ">=4.6.0", markers = "python_version < \"3.15\""},
+    {version = ">=4.14.0", markers = "python_version >= \"3.15\""},
+]
 
 [package.extras]
 dmypy = ["psutil (>=4.0)"]
@@ -1724,5 +1730,5 @@ dev = ["doc8", "flake8", "flake8-import-order", "rstcheck[sphinx]", "ruff", "sph
 
 [metadata]
 lock-version = "2.1"
-python-versions = ">=3.11,<3.14"
-content-hash = "f7b6f14a3ada1c9681a76f8b932d8b0f115a7e3b962746fe6706ffbbcf4fd577"
+python-versions = ">=3.11"
+content-hash = "cb4c2574c24f8d6e7d9dfe0636599c598fb8a10900d7771737c93e9ceadee5c9"
